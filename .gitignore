@@ -1,0 +1,19 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.db
+
+# Environment variables
+.env
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+build/
+
+# OS / Editor
+.DS_Store
+*.log
